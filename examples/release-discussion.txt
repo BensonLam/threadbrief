@@ -1,0 +1,5 @@
+Maya: Should version 1.4 change the default cache directory?
+Lin: We decided to keep the current cache directory for 1.4.
+Maya: I'll add a migration note to the release guide by Friday.
+Omar: Can we remove the legacy path reader in version 2.0?
+Lin: A third-party plugin may still depend on it. I'll check its latest release.
