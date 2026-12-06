@@ -1,0 +1,8 @@
+{
+  "items": [
+    {"kind": "decision", "summary": "Keep the current cache directory in 1.4.", "line": 2, "quote": "We decided to keep the current cache directory for 1.4."},
+    {"kind": "action", "summary": "Maya will add a migration note to the release guide by Friday.", "line": 3, "quote": "Maya: I'll add a migration note to the release guide by Friday."},
+    {"kind": "question", "summary": "Can the legacy path reader be removed in version 2.0?", "line": 4, "quote": "Can we remove the legacy path reader in version 2.0?"},
+    {"kind": "action", "summary": "Lin will check the plugin's latest release.", "line": 5, "quote": "Lin: A third-party plugin may still depend on it. I'll check its latest release."}
+  ]
+}
